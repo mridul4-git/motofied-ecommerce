@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: slategrey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(images/wallpaperflare.com_wallpaper\ \(2\).jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.container {
+  width: 400px;
+background: #050342;
+background: linear-gradient(90deg, rgba(5, 3, 66, 1) 0%, rgba(13, 13, 23, 1) 53%, rgba(20, 14, 107, 1) 100%);}
+.t>button{
+    transition: transform .5s ease;
+}
+.btn:hover{
+    background-color: green;
+    transform: translateY(-3px);
+}
+
+.log{
+    margin-left: 37%;
+    color: chocolate;
+}
+.pass{
+    display: flex;
+    margin-left: 180px;
+}
+.form-group{
+    color: beige;
+}
